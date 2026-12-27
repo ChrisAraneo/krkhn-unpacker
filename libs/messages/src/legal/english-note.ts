@@ -11,7 +11,7 @@ export const LEGAL_NOTE_ENGLISH: readonly string[] = Object.freeze([
   '    respective rights holders. This tool grants no license or rights.',
   '  * Distributing unpacked game assets -- or derivative works containing',
   '    them -- may infringe copyright or trademark rights and violate the',
-  '    game\'s EULA/Terms of Service even if local use is permitted.',,
+  '    game\'s EULA/Terms of Service even if local use is permitted.',
   '  * Pack mode can overwrite files. It writes to a separate output folder',
   '    by default; if instructed to write in-place, it attempts to create',
   '    .bak backups, but you should still keep an independent backup.',
