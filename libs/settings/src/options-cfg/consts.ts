@@ -10,11 +10,6 @@ export const SCROLL_SPEED_OFFSET = 0x18;
 export const MOUSE_SPEED_OFFSET = 0x19;
 export const BRIGHTNESS_OFFSET = 0x1a;
 
-/**
- * What the executable's own static initialiser holds: the cut-scene animations
- * on and everything else off.  A missing `OPTIONS.CFG` leaves the game with
- * exactly these.
- */
 export const DEFAULT_ANIMATIONS = 1;
 
 export const SPEED_LIMIT = 16;

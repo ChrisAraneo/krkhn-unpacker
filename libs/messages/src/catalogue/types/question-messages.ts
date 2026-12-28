@@ -1,8 +1,3 @@
-/**
- * Everything the program asks.  It takes no options: what it needs to know it
- * asks for, one question at a time, and keeps the answers for next time -- so
- * these are not help texts but the program's half of a conversation.
- */
 export interface QuestionMessages {
   mode: string;
   modeUnpack: string;

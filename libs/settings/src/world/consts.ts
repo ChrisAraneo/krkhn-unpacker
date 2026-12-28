@@ -1,8 +1,3 @@
-/**
- * The world object, which is what a save holds after its 16-byte header.  The
- * regions tile it exactly -- there is no unused gap -- and every coordinate is
- * x-major, as in the map files.
- */
 export const WORLD_SIZE = 0x8f29e;
 
 export const CELLS_OFFSET = 0x00000;
@@ -58,11 +53,6 @@ export const CURRENT_PLAYER_OFFSET = 0x23ec3;
 export const VIEW_PLAYER_OFFSET = 0x23ec7;
 export const OPTIONS_OFFSET = 0x23ecb;
 
-/**
- * The unit and building records are carried through as the bytes they are: they
- * are documented elsewhere and this library does not decode them, so a save
- * round trip keeps them exactly rather than rebuilding them.
- */
 export const UNITS_OFFSET = 0x23ee6;
 export const UNIT_SIZE = 0x2d5;
 export const UNIT_COUNT = 500;

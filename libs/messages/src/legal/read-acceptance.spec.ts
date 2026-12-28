@@ -18,10 +18,6 @@ describe('readAcceptance', () => {
     ]);
   });
 
-  /**
-   * A user pressing return to get past a prompt has not read the note, so an
-   * empty line is not an acceptance of it.
-   */
   it('should return false when the answer is an empty string', () => {
     expect(readAcceptance('')).toBe(false);
   });
