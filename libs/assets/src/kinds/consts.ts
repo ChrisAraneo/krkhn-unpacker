@@ -1,0 +1,17 @@
+export const KIND_SPRITE_SET = 'sprite-set';
+export const KIND_PALETTE = 'palette';
+export const KIND_PICTURE = 'picture';
+export const KIND_COLOR_TABLE = 'color-table';
+export const KIND_SOUND = 'sound';
+export const KIND_MAIN_MAP = 'main-map';
+export const KIND_BATTLE_MAP = 'battle-map';
+export const KIND_VIDEO = 'video';
+export const KIND_EXECUTABLE = 'executable';
+export const KIND_INSTALL_CONFIG = 'install-config';
+export const KIND_GAME_OPTIONS = 'game-options';
+export const KIND_SAVE_GAME = 'save-game';
+export const KIND_RULE_BASE = 'rule-base';
+export const KIND_PRIORITY_LIST = 'priority-list';
+export const KIND_TEXT = 'text';
+export const KIND_ARCHIVE = 'archive';
+export const KIND_RAW = 'raw';
