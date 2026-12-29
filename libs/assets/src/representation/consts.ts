@@ -1,0 +1,12 @@
+export const SUFFIX_NONE = '';
+export const SUFFIX_JSON = '.json';
+export const SUFFIX_PNG = '.png';
+export const SUFFIX_SWATCH = '.swatch.png';
+export const SUFFIX_WAV = '.wav';
+export const SUFFIX_BIN = '.bin';
+export const SUFFIX_LISTING = '.symbols.txt';
+export const SUFFIX_FRAMES = '.frames';
+export const SHEET_WIDTH_LIMIT = 1024;
+export const SHEET_GAP = 1;
+export const MASK_DRAWN = 255;
+export const NOT_DRAWN = 0;
