@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 
-import { matchBytes, toBytesFromText } from '@krkhn/common';
 import { createDeflatedBytes } from './create-deflated-bytes';
 import { createInflatedBytes } from './create-inflated-bytes';
+import { matchBytes } from 'libs/common/src/bytes/match-bytes';
+import { toBytesFromText } from 'libs/common/src/bytes/to-bytes-from-text';
 
 const PLAIN = toBytesFromText('Zazolc gesla jazn, zazolc gesla jazn.');
 
