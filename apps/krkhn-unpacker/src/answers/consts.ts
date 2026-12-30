@@ -1,0 +1,9 @@
+export const ANSWERS_VERSION = 1;
+export const ANSWERS_TOOL = 'krkhn-unpacker';
+export const ANSWERS_DIRECTORY = 'krkhn-unpacker';
+export const ANSWERS_NAME = 'answers.json';
+export const CONFIG_DIRECTORY = '.config';
+export const WINDOWS = 'win32';
+export const APPDATA = 'APPDATA';
+export const XDG_CONFIG_HOME = 'XDG_CONFIG_HOME';
+export const ANSWERS_ENV = 'KRKHN_ANSWERS';
