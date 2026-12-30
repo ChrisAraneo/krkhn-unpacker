@@ -1,9 +1,10 @@
 import { size } from 'lodash-es';
 import { describe, expect, it } from 'vitest';
 
-import { createFilledBytes, matchBytes } from '@krkhn/common';
 import { createDeflatedBytes } from './create-deflated-bytes';
 import { createInflatedBytes } from './create-inflated-bytes';
+import { createFilledBytes } from 'libs/common/src/bytes/create-filled-bytes';
+import { matchBytes } from 'libs/common/src/bytes/match-bytes';
 
 const PLAIN = createFilledBytes(4096, 0x41);
 
