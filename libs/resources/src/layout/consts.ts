@@ -1,0 +1,12 @@
+export const TOOL_NAME = 'krkhn-unpacker';
+export const TREE_VERSION = 1;
+export const MANIFEST_NAME = 'manifest.json';
+export const ARCHIVE_NAME = 'archive.json';
+export const TEXTS_NAME = 'texts.json';
+export const ARCHIVES_DIRECTORY = 'archives';
+export const LOOSE_DIRECTORY = 'loose';
+export const ORIGINALS_DIRECTORY = 'originals';
+export const EXECUTABLE_DIRECTORY = 'executable';
+export const DEFAULT_PALETTE_PATH = 'GFX/MAP.PAL';
+export const PATH_SEPARATOR = '/';
+export const IMAGE_DIRECTORY = 'image';
