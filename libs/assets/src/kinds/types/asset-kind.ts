@@ -1,0 +1,38 @@
+import type {
+  KIND_ARCHIVE,
+  KIND_BATTLE_MAP,
+  KIND_COLOR_TABLE,
+  KIND_EXECUTABLE,
+  KIND_GAME_OPTIONS,
+  KIND_INSTALL_CONFIG,
+  KIND_MAIN_MAP,
+  KIND_PALETTE,
+  KIND_PICTURE,
+  KIND_PRIORITY_LIST,
+  KIND_RAW,
+  KIND_RULE_BASE,
+  KIND_SAVE_GAME,
+  KIND_SOUND,
+  KIND_SPRITE_SET,
+  KIND_TEXT,
+  KIND_VIDEO,
+} from '../consts';
+
+export type AssetKind =
+  | typeof KIND_SPRITE_SET
+  | typeof KIND_PALETTE
+  | typeof KIND_PICTURE
+  | typeof KIND_COLOR_TABLE
+  | typeof KIND_SOUND
+  | typeof KIND_MAIN_MAP
+  | typeof KIND_BATTLE_MAP
+  | typeof KIND_VIDEO
+  | typeof KIND_EXECUTABLE
+  | typeof KIND_INSTALL_CONFIG
+  | typeof KIND_GAME_OPTIONS
+  | typeof KIND_SAVE_GAME
+  | typeof KIND_RULE_BASE
+  | typeof KIND_PRIORITY_LIST
+  | typeof KIND_TEXT
+  | typeof KIND_ARCHIVE
+  | typeof KIND_RAW;
